@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>ติดต่อเรา</title>
+    <style>
+        body {
+            font-family: 'Sarabun', sans-serif;
+            background-color: #e6f7ff;
+            padding: 40px;
+        }
+        h1 {
+            color: #007acc;
+        }
+        form {
+            max-width: 400px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px #ccc;
+        }
+        label {
+            display: block;
+            margin-top: 15px;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border: 1px solid #bbb;
+            border-radius: 4px;
+            box-sizing: border-box;
+            resize: vertical;
+        }
+        button {
+            margin-top: 20px;
+            background-color: #007acc;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #005f99;
+        }
+        a {
+            display: block;
+            text-align: center;
+            margin-top: 15px;
+            color: #007acc;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>ติดต่อเรา</h1>
+
+    <form>
+        <label for="name">ชื่อ:</label>
+        <input type="text" id="name" name="name" placeholder="กรอกชื่อของคุณ" required>
+
+        <label for="email">อีเมล:</label>
+        <input type="email" id="email" name="email" placeholder="กรอกอีเมลของคุณ" required>
+
+        <label for="message">ข้อความ:</label>
+        <textarea id="message" name="message" rows="5" placeholder="พิมพ์ข้อความที่นี่" required></textarea>
+
+        <button type="submit">ส่งข้อความ</button>
+    </form>
+
+    <a href="index.html">กลับหน้าแรก</a>
+
+</body>
+</html>
